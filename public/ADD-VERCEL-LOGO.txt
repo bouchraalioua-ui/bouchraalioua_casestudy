@@ -1,0 +1,7 @@
+Add the official Vercel logo here as:  public/vercel-logo.svg
+
+Get it from Vercel: right-click the Vercel logo while signed in to vercel.com and choose to copy the logotype SVG,
+or use the assets on vercel.com/geist/brands. Paste it into a new file named vercel-logo.svg in this folder.
+Use the black version; the site inverts it automatically in dark mode.
+
+Until the file exists, the header shows the text "▲ Vercel" instead.
